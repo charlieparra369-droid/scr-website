@@ -186,6 +186,16 @@ metricas:
     ultimos_7_dias: {oyentes: 67, streams: 311, seguidores: 71}
     top_canciones_7_dias: [{titulo: Boots On, streams: 57}, {titulo: Southern Colored Rooster, streams: 41}, {titulo: Uncle Martin, streams: 40}]
     top_playlists_7_dias: [{playlist: Release Radar, streams: 6}]
+    streams_28_dias_por_cancion:   # Spotify for Artists → Songs, al 2026-12-01
+      - {titulo: Uncle Martin, streams: 94}
+      - {titulo: Boots On, streams: 81}
+      - {titulo: When Death Calls Your Name, streams: 71}
+      - {titulo: "Livin' in an Old Country Song", streams: 61}
+      - {titulo: Southern Colored Rooster, streams: 41, nueva: true}
+      - {titulo: Break These Chains, streams: 38, nueva: true}
+      - {titulo: Me Again, streams: 38, nueva: true}
+      - {titulo: Where the Thunder Rolls, streams: 28, nueva: true}
+      - {titulo: Campfire Stories (intro), streams: 1, nota: "probablemente dura menos de 30 s, y Spotify solo cuenta un stream después de 30 s"}
     nota: "Me Again (single focal del pitch) no aparece en el top 3. Southern Colored Rooster, inédita hasta el 27, ya es la 2.ª más escuchada."
   # Datos reales aportados por la banda. Los agentes los usan tal cual y citan la fuente.
   spotify:
