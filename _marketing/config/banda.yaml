@@ -180,6 +180,10 @@ proximos_proyectos:
           sin confirmación de la banda.
 
 metricas:
+  campfire_stories_lanzamiento:
+    # Spotify for Artists, captura de la banda, 2026-12-01 (lanzamiento: 2026-11-27)
+    streams_totales_del_disco: 1936
+    ultimos_7_dias: {oyentes: 67, streams: 311, seguidores: 71}
   # Datos reales aportados por la banda. Los agentes los usan tal cual y citan la fuente.
   spotify:
     periodo: 2026-10-01 a 2026-10-28
@@ -204,7 +208,7 @@ metricas:
   spotify_publico:
     - {fecha: 2026-11-06, oyentes_mensuales: 22, fuente: "perfil público open.spotify.com/artist/6DmC1YYXIWndaude1eqIu9"}
   spotify_seguidores:
-    total: 65                      # seguidores del perfil (distinto de oyentes mensuales)
+    total: 71                      # seguidores del perfil (distinto de oyentes mensuales)
     fecha: 2026-11-20
     fuente: Spotify for Artists → Audience (últimos 28 días), captura de la banda
     historial:
@@ -214,6 +218,7 @@ metricas:
       - {fecha: 2026-11-21, total: 52, nota: "META 50 CUMPLIDA (gráfica de Spotify al 20-nov); +100 % en 28 días"}
       - {fecha: 2026-11-23, total: 59, nota: "dato de la banda"}
       - {fecha: 2026-11-25, total: 65, nota: "dato de la banda, 2 días antes del lanzamiento"}
+      - {fecha: 2026-12-01, total: 71, nota: "4 días después del lanzamiento"}
     playlist_adds_28_dias: {valor: 16, fecha: 2026-11-15}   # el 1-28 oct eran 1
   amazon_music: null               # fans pendientes
 
