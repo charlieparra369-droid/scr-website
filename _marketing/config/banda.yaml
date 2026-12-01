@@ -184,6 +184,9 @@ metricas:
     # Spotify for Artists, captura de la banda, 2026-12-01 (lanzamiento: 2026-11-27)
     streams_totales_del_disco: 1936
     ultimos_7_dias: {oyentes: 67, streams: 311, seguidores: 71}
+    top_canciones_7_dias: [{titulo: Boots On, streams: 57}, {titulo: Southern Colored Rooster, streams: 41}, {titulo: Uncle Martin, streams: 40}]
+    top_playlists_7_dias: [{playlist: Release Radar, streams: 6}]
+    nota: "Me Again (single focal del pitch) no aparece en el top 3. Southern Colored Rooster, inédita hasta el 27, ya es la 2.ª más escuchada."
   # Datos reales aportados por la banda. Los agentes los usan tal cual y citan la fuente.
   spotify:
     periodo: 2026-10-01 a 2026-10-28
