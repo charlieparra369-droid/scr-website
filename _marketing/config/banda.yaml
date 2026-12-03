@@ -184,6 +184,7 @@ metricas:
     # Spotify for Artists, captura de la banda, 2026-12-01 (lanzamiento: 2026-11-27)
     streams_totales_del_disco: 1936
     ultimos_7_dias: {oyentes: 67, streams: 311, seguidores: 71}
+    al_2026_12_03: {streams_totales_del_disco: 2036, ultimos_7_dias: {oyentes: 73, streams: 412, seguidores: 151}}
     top_canciones_7_dias: [{titulo: Boots On, streams: 57}, {titulo: Southern Colored Rooster, streams: 41}, {titulo: Uncle Martin, streams: 40}]
     top_playlists_7_dias: [{playlist: Release Radar, streams: 6}]
     streams_28_dias_por_cancion:   # Spotify for Artists → Songs, al 2026-12-01
@@ -221,7 +222,7 @@ metricas:
   spotify_publico:
     - {fecha: 2026-11-06, oyentes_mensuales: 22, fuente: "perfil público open.spotify.com/artist/6DmC1YYXIWndaude1eqIu9"}
   spotify_seguidores:
-    total: 71                      # seguidores del perfil (distinto de oyentes mensuales)
+    total: 151                     # seguidores del perfil (distinto de oyentes mensuales)
     fecha: 2026-11-20
     fuente: Spotify for Artists → Audience (últimos 28 días), captura de la banda
     historial:
@@ -232,6 +233,7 @@ metricas:
       - {fecha: 2026-11-23, total: 59, nota: "dato de la banda"}
       - {fecha: 2026-11-25, total: 65, nota: "dato de la banda, 2 días antes del lanzamiento"}
       - {fecha: 2026-12-01, total: 71, nota: "4 días después del lanzamiento"}
+      - {fecha: 2026-12-03, total: 151, nota: "salto de +80 en 2 días; causa por confirmar con la banda"}
     playlist_adds_28_dias: {valor: 16, fecha: 2026-11-15}   # el 1-28 oct eran 1
   amazon_music: null               # fans pendientes
 
