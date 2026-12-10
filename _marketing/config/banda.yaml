@@ -186,6 +186,10 @@ metricas:
     ultimos_7_dias: {oyentes: 67, streams: 311, seguidores: 71}
     al_2026_12_03: {streams_totales_del_disco: 2036, ultimos_7_dias: {oyentes: 73, streams: 412, seguidores: 151}}
     al_2026_12_07: {streams_totales_del_disco: 2202, ultimos_7_dias: {oyentes: 73, streams: 355, seguidores: 246}}
+    al_2026_12_10:
+      streams_totales_del_disco: 2272
+      ultimos_7_dias: {oyentes: 76, streams: 307, seguidores: 260}
+      streams_28_dias: {Boots On: 139, Uncle Martin: 121, When Death Calls Your Name: 96, "Livin' in an Old Country Song": 93, Southern Colored Rooster: 91, Me Again: 79, Break These Chains: 78, Where the Thunder Rolls: 59, Campfire Stories (intro): 2}
     top_canciones_7_dias: [{titulo: Boots On, streams: 57}, {titulo: Southern Colored Rooster, streams: 41}, {titulo: Uncle Martin, streams: 40}]
     top_playlists_7_dias: [{playlist: Release Radar, streams: 6}]
     streams_28_dias_por_cancion:   # Spotify for Artists → Songs, al 2026-12-01
@@ -221,10 +225,11 @@ metricas:
       - {fecha: 2026-11-05, seguidores: 445, nota: "subida por un sorteo en un programa: se regaló un libro a cambio de seguir a @scrband"}
       - {fecha: 2026-11-25, seguidores: 460}
       - {fecha: 2026-12-07, seguidores: 603, posts: 42, vistas_30_dias: 17000, nota: "Reel tocando el bajo con la camiseta de SCR: 1.782 vistas, el más visto del perfil"}
+      - {fecha: 2026-12-10, seguidores: 659, nota: "panel 30 días (9 nov - 8 dic): 25.028 vistas, 7.696 cuentas, +189 seguidores netos, 881 visitas al perfil, 211 toques en el link de la bio. Vistas: posts 7,5 mil, Stories 6,2 mil, Reels 3,8 mil. Audiencia: Costa Rica 94,9 %, EE. UU. 2,3 %; español 95,4 %, inglés 3,9 %. Reel del bajo: 9.429 vistas"}
   spotify_publico:
     - {fecha: 2026-11-06, oyentes_mensuales: 22, fuente: "perfil público open.spotify.com/artist/6DmC1YYXIWndaude1eqIu9"}
   spotify_seguidores:
-    total: 246                     # seguidores del perfil (distinto de oyentes mensuales)
+    total: 260                     # seguidores del perfil (distinto de oyentes mensuales)
     fecha: 2026-11-20
     fuente: Spotify for Artists → Audience (últimos 28 días), captura de la banda
     historial:
@@ -237,6 +242,7 @@ metricas:
       - {fecha: 2026-12-01, total: 71, nota: "4 días después del lanzamiento"}
       - {fecha: 2026-12-03, total: 151, nota: "salto de +80 en 2 días; causa por confirmar con la banda"}
       - {fecha: 2026-12-07, total: 246}
+      - {fecha: 2026-12-10, total: 260}
     playlist_adds_28_dias: {valor: 16, fecha: 2026-11-15}   # el 1-28 oct eran 1
   amazon_music: null               # fans pendientes
 
