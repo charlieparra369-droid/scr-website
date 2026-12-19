@@ -229,7 +229,7 @@ metricas:
   spotify_publico:
     - {fecha: 2026-11-06, oyentes_mensuales: 22, fuente: "perfil público open.spotify.com/artist/6DmC1YYXIWndaude1eqIu9"}
   spotify_seguidores:
-    total: 260                     # seguidores del perfil (distinto de oyentes mensuales)
+    total: 400                     # seguidores del perfil (distinto de oyentes mensuales)
     fecha: 2026-11-20
     fuente: Spotify for Artists → Audience (últimos 28 días), captura de la banda
     historial:
@@ -243,6 +243,7 @@ metricas:
       - {fecha: 2026-12-03, total: 151, nota: "salto de +80 en 2 días; causa por confirmar con la banda"}
       - {fecha: 2026-12-07, total: 246}
       - {fecha: 2026-12-10, total: 260}
+      - {fecha: 2026-12-19, total: 400, nota: "streams totales del disco 2.583; 7 días: 74 oyentes, 238 streams"}
     playlist_adds_28_dias: {valor: 16, fecha: 2026-11-15}   # el 1-28 oct eran 1
   amazon_music: null               # fans pendientes
 
